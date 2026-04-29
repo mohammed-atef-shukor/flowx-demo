@@ -53,7 +53,7 @@ export default function Sidebar() {
 
       <div className="px-5 mb-6">
         <Link 
-          to="/new-transfer"
+          to="/transfer/new"
           className="flex items-center justify-center gap-2 w-full py-2.5 px-4 bg-navy-900 text-white rounded-lg font-semibold text-sm hover:bg-navy-800 transition-all shadow-ambient"
         >
           <Plus size={18} />
@@ -101,3 +101,4 @@ export default function Sidebar() {
     </aside>
   );
 }
+

@@ -6,20 +6,22 @@ import { cn } from '@/shared/utils';
 import Footer from '@/shared/components/layout/Footer';
 import Navbar from '@/shared/components/layout/Navbar';
 import { useDemoContext } from '@/core/providers/DemoProvider';
-import { Sidebar } from 'lucide-react';
+import Sidebar from '@/shared/components/layout/Sidebar';
+import { useDashboardStats } from '../hooks/useDashboardStats';
 
 export default function DashboardPage() {
   const navigate = useNavigate();
   const { transactions } = useDemoContext();
+  const { data: apiStats, loading: statsLoading } = useDashboardStats();
 
   const completedCount = transactions.filter((tx) => tx.status === 'Completed').length;
   const activeCount = transactions.filter((tx) => !['Completed', 'Refunded', 'Failed'].includes(tx.status)).length;
   const escrowTotal = transactions.reduce((sum, tx) => sum + tx.amount, 0);
 
   const stats = [
-    { label: 'Total Balance (Escrow)', value: `$${escrowTotal.toFixed(2)}` },
-    { label: 'Active Requests', value: String(activeCount) },
-    { label: 'Completed Transfers', value: String(completedCount) },
+    { label: 'Total Balance (Escrow)', value: apiStats ? `$${apiStats.totalTransferred.toFixed(2)}` : `$${escrowTotal.toFixed(2)}` },
+    { label: 'Active Requests', value: apiStats ? String(apiStats.activeTransactions) : String(activeCount) },
+    { label: 'Completed Transfers', value: apiStats ? String(apiStats.completedTransfers) : String(completedCount) },
     { label: 'Trust Score', value: '98/100' },
   ];
 
