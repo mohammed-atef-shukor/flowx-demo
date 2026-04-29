@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useDemoContext } from '@/context/DemoContext';
-
-export default function DemoControlPanel() {
+import { useDemoContext } from '@/core/providers/DemoProvider';
+import { cn } from '@/shared/utils';
+ export default function DemoControlPanel() {
   const [open, setOpen] = useState(false);
   const navigate = useNavigate();
   const {

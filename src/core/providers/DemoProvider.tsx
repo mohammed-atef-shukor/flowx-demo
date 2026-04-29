@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useMemo, useReducer } from 'react';
-import { DEMO_CONFIG, DEMO_USERS, NotificationItem, Transaction, TxStatus } from '@/lib/demoStore';
-
+import { Transaction, DEMO_CONFIG, NotificationItem, TxStatus, DEMO_USERS } from '@/shared/utils/demoStoreUtils';
+ 
 type DemoState = {
   transactions: Transaction[];
   activeTxId: string | null;

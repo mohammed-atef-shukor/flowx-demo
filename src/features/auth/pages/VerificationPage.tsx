@@ -14,12 +14,12 @@ import {
   CreditCard,
   Lock,
   Hourglass,
-  CheckCircle2
+  CheckCircle2,
+  Sidebar
 } from 'lucide-react';
-import { cn } from '@/lib/utils';
-import Sidebar from '@/components/Sidebar';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
+import { cn } from '@/shared/utils';
+import Footer from '@/shared/components/layout/Footer';
+import Navbar from '@/shared/components/layout/Navbar';
 
 const steps = [
   { id: 1, label: 'Personal Info', status: 'complete' },

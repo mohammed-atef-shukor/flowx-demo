@@ -5,19 +5,19 @@
 
 import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import LandingPage from './pages/LandingPage';
-import SignupPage from './pages/SignupPage';
-import DashboardPage from './pages/DashboardPage';
-import VerificationPage from './pages/VerificationPage';
-import NewTransferPage from './pages/NewTransferPage';
-import MatchFoundPage from './pages/MatchFoundPage';
-import AdminDashboardPage from './pages/AdminDashboardPage';
-import AwaitingDepositPage from './pages/AwaitingDepositPage';
-import TransactionStatusPage from './pages/TransactionStatusPage';
-import DisputePage from './pages/DisputePage';
-import { DemoProvider } from './context/DemoContext';
-import DemoControlPanel from './components/DemoControlPanel';
-import NotificationToast from './components/NotificationToast';
+import LandingPage from '../features/auth/pages/LandingPage';
+ import DashboardPage from '../features/dashboard/pages/DashboardPage';
+ import NewTransferPage from '../features/transfers/pages/NewTransferPage';
+import MatchFoundPage from '../features/transfers/pages/MatchFoundPage';
+import AdminDashboardPage from '../features/dashboard/pages/AdminDashboardPage';
+import AwaitingDepositPage from '../features/transfers/pages/AwaitingDepositPage';
+ import DisputePage from '../features/transfers/pages/DisputePage';
+import { DemoProvider } from '../core/providers/DemoProvider';
+import DemoControlPanel from '@/shared/components/ui/DemoControlPanel';
+import NotificationToast from '@/shared/components/feedback/NotificationToast';
+import TransactionStatusPage from '../features/transfers/pages/TransactionStatusPage';
+import VerificationPage from '../features/auth/pages/VerificationPage';
+import SignupPage from '@/features/auth/pages/SignupPage';
 
 export default function App() {
   return (
@@ -46,3 +46,4 @@ export default function App() {
     </DemoProvider>
   );
 }
+

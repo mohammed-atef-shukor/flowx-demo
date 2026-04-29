@@ -2,8 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Shield, User, Building2, Mail, Lock, Eye, EyeOff, ArrowRight } from 'lucide-react';
-import { cn } from '@/lib/utils';
-import { AccountType } from '@/types';
+import { cn } from '@/shared/utils';
+import { AccountType } from '@/shared/types';
 
 export default function SignupPage() {
   const navigate = useNavigate();

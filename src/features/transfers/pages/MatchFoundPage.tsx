@@ -2,9 +2,9 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { CheckCircle2, ShieldCheck, ArrowRight, ArrowLeftRight, Zap } from 'lucide-react';
-import Sidebar from '@/components/Sidebar';
-import { useDemoContext } from '@/context/DemoContext';
-
+import { cn } from '@/shared/utils';
+import { useDemoContext } from '@/core/providers/DemoProvider';
+import { Sidebar } from 'lucide-react';
 export default function MatchFoundPage() {
   const navigate = useNavigate();
   const { activeTx, confirmMatch } = useDemoContext();

@@ -1,12 +1,11 @@
 import React, { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { ArrowRight, ArrowLeft, Wallet, Building, CreditCard, AlertCircle, ShieldCheck } from 'lucide-react';
-import { cn } from '@/lib/utils';
-import Sidebar from '@/components/Sidebar';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import { useDemoContext } from '@/context/DemoContext';
+import { ArrowRight, ArrowLeft, Wallet, Building, CreditCard, AlertCircle, ShieldCheck, Sidebar } from 'lucide-react';
+import { cn } from '@/shared/utils';
+import Footer from '@/shared/components/layout/Footer';
+import Navbar from '@/shared/components/layout/Navbar';
+
 
 export default function NewTransferPage() {
   const navigate = useNavigate();
@@ -147,3 +146,7 @@ export default function NewTransferPage() {
     </div>
   );
 }
+function useDemoContext(): { createTransaction: any; autoMatch: any; config: any; } {
+  throw new Error('Function not implemented.');
+}
+

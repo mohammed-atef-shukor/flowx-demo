@@ -2,11 +2,11 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { useNavigate } from 'react-router-dom';
 import { Plus, CheckCircle2, ShieldCheck, MoreHorizontal, ArrowRight } from 'lucide-react';
-import { cn } from '@/lib/utils';
-import Navbar from '@/components/Navbar';
-import Sidebar from '@/components/Sidebar';
-import Footer from '@/components/Footer';
-import { useDemoContext } from '@/context/DemoContext';
+import { cn } from '@/shared/utils';
+import Footer from '@/shared/components/layout/Footer';
+import Navbar from '@/shared/components/layout/Navbar';
+import { useDemoContext } from '@/core/providers/DemoProvider';
+import { Sidebar } from 'lucide-react';
 
 export default function DashboardPage() {
   const navigate = useNavigate();

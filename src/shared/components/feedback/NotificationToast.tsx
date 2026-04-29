@@ -1,8 +1,8 @@
 import React, { useEffect } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { Bell } from 'lucide-react';
-import { useDemoContext } from '@/context/DemoContext';
-
+import { useDemoContext } from '@/core/providers/DemoProvider';
+ 
 export default function NotificationToast() {
   const { notifications, dismissNotification } = useDemoContext();
 

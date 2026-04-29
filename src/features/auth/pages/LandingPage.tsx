@@ -16,7 +16,7 @@ import {
   Globe,
   Quote
 } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/shared/utils';
 
 export default function LandingPage() {
   const partners = ['GLOBAL PAY', 'CORRIDOR X', 'LEVANT TRUST', 'MED TRADE', 'NORDIC FLOW', 'SAHARA BRIDGE', 'ATLAS FUND'];

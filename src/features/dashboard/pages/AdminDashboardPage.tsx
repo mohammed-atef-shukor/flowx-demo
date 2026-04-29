@@ -1,10 +1,10 @@
 import React, { useMemo, useState } from 'react';
 import { Shield, Users, Activity, Filter, Search } from 'lucide-react';
-import Sidebar from '@/components/Sidebar';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import { cn } from '@/lib/utils';
-import { useDemoContext } from '@/context/DemoContext';
+import { cn } from '@/shared/utils';
+import Footer from '@/shared/components/layout/Footer';
+import Navbar from '@/shared/components/layout/Navbar';
+import { useDemoContext } from '@/core/providers/DemoProvider';
+import { Sidebar } from 'lucide-react';
 
 export default function AdminDashboardPage() {
   const { transactions, config, setConfig, resetDemo, resolveDispute, adminApprove, adminRefund } = useDemoContext();

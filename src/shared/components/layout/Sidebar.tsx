@@ -14,7 +14,7 @@ import {
   LayoutDashboard,
   ShieldAlert
 } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/shared/utils';
 
 const navItems = [
   { label: 'Overview', href: '/dashboard', icon: LayoutDashboard },
@@ -101,4 +101,3 @@ export default function Sidebar() {
     </aside>
   );
 }
-

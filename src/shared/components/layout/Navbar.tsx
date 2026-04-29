@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Search, Bell, HelpCircle, Menu, X, LayoutDashboard, UserCheck, Shield, ArrowLeftRight, Store, Wallet, BarChart3, LogOut, ShieldAlert } from 'lucide-react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/shared/utils';
 
 const navItems = [
   { label: 'Overview', href: '/dashboard', icon: LayoutDashboard },

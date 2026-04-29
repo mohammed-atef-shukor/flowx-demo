@@ -1,10 +1,11 @@
 import React from 'react';
 import { Link, useParams } from 'react-router-dom';
-import Sidebar from '@/components/Sidebar';
-import Navbar from '@/components/Navbar';
-import Footer from '@/components/Footer';
-import { useDemoContext } from '@/context/DemoContext';
-import { cn } from '@/lib/utils';
+
+import { cn } from '@/shared/utils';
+import Footer from '@/shared/components/layout/Footer';
+import Navbar from '@/shared/components/layout/Navbar';
+import { useDemoContext } from '@/core/providers/DemoProvider';
+import Sidebar from '@/shared/components/layout/Sidebar';
 
 const steps = ['Submitted', 'Match Found', 'Escrow', 'Processing Payouts', 'Completed'];
 
